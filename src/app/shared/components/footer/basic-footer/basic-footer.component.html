@@ -29,43 +29,34 @@
 
       <!-- Assistance Links -->
       <div class="ft-col">
-        <h4 class="ft-title">Assistance</h4>
+        <h4 class="ft-title">Assistance &amp; Policies</h4>
         <ul class="ft-links">
-          <li><a routerLink="/about-us">Our Story</a></li>
-          <li><a routerLink="/contact">Contact Concierge</a></li>
-          <li><a routerLink="/shipping-returns">Shipping & Returns</a></li>
-          <li><a routerLink="/terms-conditions">Terms of Service</a></li>
+          <li><a routerLink="/Contact-Us">Contact Us</a></li>
+          <li><a routerLink="/term-condition">Terms &amp; Conditions</a></li>
           <li><a routerLink="/privacy-policy">Privacy Policy</a></li>
+          <li><a routerLink="/refund-and-cancellation">Refund &amp; Cancellation</a></li>
+          <li><a routerLink="/return-policy">Return Policy</a></li>
+          <li><a routerLink="/shipping-policy">Shipping Policy</a></li>
         </ul>
       </div>
 
-      <!-- Newsletter (Featured Col) -->
-      <div class="ft-col ft-col--newsletter">
-        <h4 class="ft-title">The Inner Circle</h4>
-        <p class="ft-sub">Exclusive drops, private edits, and insider access straight to your inbox.</p>
-        
-        <div class="ft-form">
-          <input type="email"
-                 class="ft-input"
-                 placeholder="Email address"
-                 [formControl]="email"
-                 (keyup.enter)="submitNewsletter()">
-          <button type="button"
-                  class="ft-btn"
-                  (click)="submitNewsletter()"
-                  [disabled]="isSubmitting">
-            Subscribe
-          </button>
-        </div>
-        <p class="ft-error" *ngIf="email.touched && email.errors?.['email']">
-          Please enter a valid email.
-        </p>
-        
-        <div class="ft-social">
-          <a href="https://www.instagram.com/SPARKSHOPWEARofficial/" target="_blank" rel="noopener"><i class="ri-instagram-line"></i></a>
-          <a href="https://www.facebook.com/profile.php?id=61587125992259" target="_blank" rel="noopener"><i class="ri-facebook-fill"></i></a>
-          <a href="https://www.youtube.com/&#64;SPARKSHOPWEARofficial" target="_blank" rel="noopener"><i class="ri-youtube-fill"></i></a>
-          <a href="https://www.pinterest.com/SPARKSHOPWEARofficial/" target="_blank" rel="noopener"><i class="ri-pinterest-fill"></i></a>
+      <!-- Corporate Office -->
+      <div class="ft-col ft-col--office">
+        <h4 class="ft-title">Corporate Office</h4>
+        <div class="ft-office">
+          <p class="ft-office__company">GAONVASHI SOFTECH PRIVATE LIMITED</p>
+          <a href="mailto:info&#64;vashiandco.com" class="ft-office__item ft-office__email">
+            <i class="ri-mail-line"></i>
+            <span>info&#64;vashiandco.com</span>
+          </a>
+          <p class="ft-office__item ft-office__address">
+            <i class="ri-map-pin-line"></i>
+            <span>SIDHARTH NAGAR COLONY, NEAR- LAXMI VIHAR COLONY, Saharanpur Kutchery, Saharanpur, Saharanpur, Uttar Pradesh, India, 247001</span>
+          </p>
+          <div class="ft-office__legal">
+            <span>CIN: U46419UP2022PTC169022</span>
+            <span>GST: 09AAJCG9799E2ZS</span>
+          </div>
         </div>
       </div>
       
@@ -73,14 +64,7 @@
 
     <!-- ── BOTTOM BAR ──────────────────────────────────── -->
     <div class="ft-bottom">
-      <div class="ft-bottom__contact">
-        <a href="mailto:gaonvashisoftech&#64;gmail.com" class="ft-contact-email">gaonvashisoftech&#64;gmail.com</a>
-        <span class="ft-contact-dot">•</span>
-        <address class="ft-contact-address">
-          SIDHARTH NAGAR COLONY, NEAR- LAXMI VIHAR COLONY, Saharanpur, Kutchery, Saharanpur, Uttar Pradesh, India, 247001
-        </address>
-      </div>
-      <p class="ft-bottom__copy">© 2026 GAONVASHI SOFTECH PVT LTD. All rights reserved.</p>
+      <p class="ft-bottom__copy">&copy; 2026 GAONVASHI SOFTECH PRIVATE LIMITED. All rights reserved.</p>
     </div>
 
   </div>

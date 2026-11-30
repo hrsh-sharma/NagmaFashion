@@ -5,15 +5,15 @@
         <li>
             <i class="ri-home-line"></i>
             <div *ngIf="!data?.footer?.about_address">
-                <div>5th Floor, G-14, Office No. 507</div>
-                <div>Sector 3 Road, Sector 3</div>
-                <div>Noida, Gautam Buddha Nagar, Uttar Pradesh – 201301</div>
+                <div>SIDHARTH NAGAR COLONY, NEAR- LAXMI VIHAR COLONY</div>
+                <div>Saharanpur Kutchery, Saharanpur</div>
+                <div>Saharanpur, Uttar Pradesh, India, 247001</div>
             </div>
             <a href="https://www.google.com/maps" target="_blank" title="View on Google Maps" *ngIf="data?.footer?.about_address">{{ data?.footer?.about_address }}</a>
         </li>
         <li>
             <i class="ri-mail-line"></i>
-            <a href="mailto:{{ data?.footer?.about_email || 'info&#64;sparkshopwear.com' }}" title="Send us an email">{{ data?.footer?.about_email || 'info&#64;sparkshopwear.com' }}</a>
+            <a href="mailto:{{ data?.footer?.about_email || 'info&#64;vashiandco.com' }}" title="Send us an email">{{ data?.footer?.about_email || 'info&#64;vashiandco.com' }}</a>
         </li>
     </ul>
     <!-- <ul class="address">

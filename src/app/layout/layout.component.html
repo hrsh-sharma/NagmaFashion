@@ -21,3 +21,6 @@
 
 <app-newsletter-modal *ngIf="(themeOption$ | async)?.popup?.news_letter?.is_enable"></app-newsletter-modal>
 <app-exit-modal it-modal *ngIf="exit && (themeOption$ | async)?.popup?.exit?.is_enable"></app-exit-modal>
+
+<!-- Login Popup Modal (triggered by auth guard / add-to-cart) -->
+<app-login-modal></app-login-modal>

@@ -88,6 +88,7 @@ import { RefundModalComponent } from './components/widgets/modal/refund-modal/re
 import { CartPopupModalComponent } from './components/widgets/modal/cart-popup-modal/cart-popup-modal.component';
 import { VariantAttributesComponent } from './components/widgets/variant-attributes/variant-attributes.component';
 import { PayModalComponent } from './components/widgets/modal/pay-modal/pay-modal.component';
+import { LoginModalComponent } from './components/widgets/modal/login-modal/login-modal.component';
 import { DigitalProductBoxComponent } from './components/widgets/product-box/digital-product-box/digital-product-box.component';
 import { SubscribeFooterComponent } from './components/footer/subscribe-footer/subscribe-footer.component';
 import { LinkBoxComponent } from './components/widgets/menu/link-box/link-box.component';
@@ -205,7 +206,8 @@ import { SearchFilterPipe } from './pipe/search-filter.pipe';
     SearchDropdownComponent,
     BreadcrumbDigitalComponent,
     SeoHeadingComponent,
-    CartSidebarComponent
+    CartSidebarComponent,
+    LoginModalComponent
   ],
   imports: [
     CommonModule,
@@ -274,7 +276,8 @@ import { SearchFilterPipe } from './pipe/search-filter.pipe';
     SearchFilterPipe,
     BreadcrumbDigitalComponent,
     SeoHeadingComponent,
-    CartSidebarComponent
+    CartSidebarComponent,
+    LoginModalComponent
   ]
 })
 export class SharedModule { }

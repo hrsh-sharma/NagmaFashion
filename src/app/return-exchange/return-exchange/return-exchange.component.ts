@@ -19,8 +19,8 @@ export class ReturnExchangeComponent implements OnInit {
       title: 'Easy 7-Day Return Policy – Shop Risk-Free | Gaonvashi',
       description: 'Shop with confidence at Gaonvashi. Our easy 7-day return policy ensures you can shop risk-free. Learn about our simple return and exchange process.',
       keywords: 'return policy, exchange policy, 7-day return, shop risk-free, Gaonvashi returns',
-      canonicalUrl: 'https://sparkshopwear.com/return-policy',
-      url: 'https://sparkshopwear.com/return-policy',
+      canonicalUrl: 'http://vashiandco.com/return-policy',
+      url: 'http://vashiandco.com/return-policy',
       type: 'website'
     });
   }

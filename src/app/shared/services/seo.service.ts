@@ -237,7 +237,7 @@ export class SeoService {
         "itemCondition": "https://schema.org/NewCondition",
         "seller": {
           "@type": "Organization",
-          "name": "GAONVASHI RETAIL SOLUTIONS PRIVATE LIMITED"
+          "name": "GAONVASHI SOFTECH PRIVATE LIMITED"
         }
       }
     };
@@ -260,17 +260,17 @@ export class SeoService {
     const structuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "GAONVASHI RETAIL SOLUTIONS PRIVATE LIMITED",
-      "legalName": "GAONVASHI RETAIL SOLUTIONS PRIVATE LIMITED",
-      "url": "https://sparkshopwear.com",
-      "logo": "https://sparkshopwear.com/assets/images/logo.png",
-      "email": "info@sparkshopwear.com",
+      "name": "GAONVASHI SOFTECH PRIVATE LIMITED",
+      "legalName": "GAONVASHI SOFTECH PRIVATE LIMITED",
+      "url": "http://vashiandco.com/",
+      "logo": "http://vashiandco.com/assets/images/logo.png",
+      "email": "info@vashiandco.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "5th Floor, G-14, Office No. 507, Sector 3 Road, Sector 3",
-        "addressLocality": "Noida",
+        "streetAddress": "SIDHARTH NAGAR COLONY, NEAR- LAXMI VIHAR COLONY, Saharanpur Kutchery",
+        "addressLocality": "Saharanpur",
         "addressRegion": "Uttar Pradesh",
-        "postalCode": "201301",
+        "postalCode": "247001",
         "addressCountry": "IN"
       },
       "sameAs": [
@@ -282,8 +282,7 @@ export class SeoService {
       ],
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+91-7428187182",
-        "email": "info@sparkshopwear.com",
+        "email": "info@vashiandco.com",
         "contactType": "customer service"
       }
     };
@@ -325,10 +324,10 @@ export class SeoService {
       },
       "publisher": {
         "@type": "Organization",
-        "name": "GAONVASHI RETAIL SOLUTIONS PRIVATE LIMITED",
+        "name": "GAONVASHI SOFTECH PRIVATE LIMITED",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://sparkshopwear.com/assets/images/logo.png"
+          "url": "http://vashiandco.com/assets/images/logo.png"
         }
       },
       "datePublished": article.publishedDate,
@@ -450,7 +449,7 @@ export class SeoService {
       description: 'Shop premium men’s and women’s fashion at Gaonvashi. Explore stylish shirts, jackets, suits, denim, and more with fast delivery across India, COD options, and easy returns.',
       keywords: 'activewear, gym wear, joggers, men\'s clothes, women\'s clothes, stylish outfits, comfort fit, performance clothing, GAONVASHI',
       type: 'website',
-      url: 'https://sparkshopwear.com/'
+      url: 'http://vashiandco.com/'
     });
   }
 
@@ -468,7 +467,7 @@ export class SeoService {
    * Set SEO data specifically for product pages
    * This method provides a convenient way to set all product-related SEO data
    */
-  setProductPageSEO(product: any, productSlug: string | null, baseUrl: string = 'https://sparkshopwear.com'): void {
+  setProductPageSEO(product: any, productSlug: string | null, baseUrl: string = 'http://vashiandco.com'): void {
     // Handle null/undefined slug
     const slug = productSlug || product.slug || `product-${product.id}`;
     const productUrl = `${baseUrl}/product/${slug}`;

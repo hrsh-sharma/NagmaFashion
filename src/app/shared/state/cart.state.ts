@@ -1,4 +1,5 @@
 import { Injectable } from "@angular/core";
+import { Router } from "@angular/router";
 import { Action, Selector, State, StateContext, Store } from "@ngxs/store";
 import { of, tap } from "rxjs";
 import {
@@ -6,7 +7,9 @@ import {
   CloseStickyCart, ToggleSidebarCart, ClearCart, ReplaceCart, SyncCart
 } from "../action/cart.action";
 import { Cart, CartModel } from "../interface/cart.interface";
+import { AuthService } from "../services/auth.service";
 import { CartService } from "../services/cart.service";
+import { LoginModalService } from "../services/login-modal.service";
 import { NotificationService } from "../services/notification.service";
 
 export interface CartStateModel {
@@ -32,6 +35,9 @@ export class CartState {
 
   constructor(private cartService: CartService,
     private notificationService: NotificationService,
+    private authService: AuthService,
+    private loginModalService: LoginModalService,
+    private router: Router,
     private store: Store) {
   }
 
@@ -107,7 +113,9 @@ export class CartState {
     }
 
     if (!this.store.selectSnapshot(state => state.auth && state.auth.access_token)) {
-      return this.store.dispatch(new AddToCartLocalStorage(action.payload));
+      this.authService.redirectUrl = this.router.url;
+      this.loginModalService.open();
+      return of(null);
     }
 
     return this.cartService.addToCart(action.payload).pipe(

@@ -39,10 +39,10 @@ export class ContactUsComponent implements OnInit {
       title: 'Contact Gaonvashi – We\'re Here to Help You 24/7',
       description: 'Get in touch with Gaonvashi customer support. We\'re available 24/7 to help with orders, products, and any questions you may have.',
       keywords: 'contact us, customer support, help, Gaonvashi contact, customer service',
-      canonicalUrl: 'https://sparkshopwear.com/Contact-Us',
-      url: 'https://sparkshopwear.com/Contact-Us',
+      canonicalUrl: 'http://vashiandco.com/Contact-Us',
+      url: 'http://vashiandco.com/Contact-Us',
       type: 'website',
-      image: 'https://sparkshopwear.com/assets/images/contact-us.jpg'
+      image: 'http://vashiandco.com/assets/images/contact-us.jpg'
     });
   }
 

@@ -54,6 +54,7 @@ const routes: Routes = [
   {
     path: 'product/:slug',
     component: ProductComponent,
+    canActivate: [AuthGuard],
     resolve: {
       data: ProductResolver
     }

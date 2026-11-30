@@ -6,6 +6,7 @@ import { map, catchError } from 'rxjs/operators';
 import { GetUserDetails } from './../../shared/action/account.action';
 import { AuthService } from './../../shared/services/auth.service';
 import { AccountState } from './../../shared/state/account.state';
+import { LoginModalService } from './../../shared/services/login-modal.service';
 
 @Injectable({
   providedIn: 'root'
@@ -14,7 +15,8 @@ export class AuthGuard {
 
   constructor(private store: Store,
     private router: Router,
-    private authService: AuthService) {}
+    private authService: AuthService,
+    private loginModalService: LoginModalService) {}
 
   canActivate(route: ActivatedRouteSnapshot,
     state: RouterStateSnapshot): Observable<boolean | UrlTree> {
@@ -22,7 +24,9 @@ export class AuthGuard {
     this.authService.redirectUrl = state.url;
 
     if (!this.store.selectSnapshot(s => s.auth && s.auth.access_token)) {
-      return of(this.router.createUrlTree(['/auth/login']));
+      // Show login popup instead of redirecting to /auth/login
+      this.loginModalService.open();
+      return of(false);
     }
 
     // If user already in store and verified, skip the API round-trip entirely
@@ -41,7 +45,10 @@ export class AuthGuard {
         }
         return true;
       }),
-      catchError(() => of(this.router.createUrlTree(['/auth/login'])))
+      catchError(() => {
+        this.loginModalService.open();
+        return of(false);
+      })
     );
   }
 

@@ -26,31 +26,31 @@ $lux-text:       #1E293B;
 // ── MASSIVE CENTER LOGO ──────────────────────────────────
 .ft-light__brand {
   text-align: center;
-  padding: 80px 20px 60px;
+  padding: 56px 20px 44px;
   border-bottom: 1px solid $lux-border;
-  margin-bottom: 60px;
+  margin-bottom: 48px;
   background-color: $lux-cream;
 }
 
 .ft-logo {
   font-family: "Playfair Display", serif;
-  font-size: 52px;
+  font-size: 46px;
   font-weight: 700;
   color: $lux-navy;
-  letter-spacing: 0.15em;
-  margin-bottom: 16px;
+  letter-spacing: 0.16em;
+  margin-bottom: 12px;
   text-transform: uppercase;
   
   @media (max-width: 768px) {
-    font-size: 36px;
+    font-size: 32px;
   }
 }
 
 .ft-tagline {
-  font-size: 15px;
-  color: rgba($lux-navy, 0.6);
-  letter-spacing: 0.05em;
-  max-width: 600px;
+  font-size: 14px;
+  color: rgba($lux-navy, 0.65);
+  letter-spacing: 0.04em;
+  max-width: 560px;
   margin: 0 auto;
   line-height: 1.6;
 }
@@ -58,12 +58,13 @@ $lux-text:       #1E293B;
 // ── 3-COLUMN MAIN AREA ───────────────────────────────────
 .ft-main {
   display: grid;
-  grid-template-columns: 1fr 1fr 1.5fr;
-  gap: 60px;
-  margin-bottom: 80px;
+  grid-template-columns: 1fr 1fr 1.4fr;
+  gap: 48px;
+  margin-bottom: 52px;
 
   @media (max-width: 992px) {
     grid-template-columns: 1fr 1fr;
+    gap: 36px;
   }
   @media (max-width: 600px) {
     grid-template-columns: 1fr;
@@ -73,12 +74,12 @@ $lux-text:       #1E293B;
 
 .ft-title {
   font-family: "Playfair Display", serif;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 700;
   color: $lux-gold;
   text-transform: uppercase;
-  letter-spacing: 0.15em;
-  margin-bottom: 24px;
+  letter-spacing: 0.14em;
+  margin-bottom: 20px;
 }
 
 // ── LIST LINKS ───────────────────────────────────────────
@@ -89,112 +90,97 @@ $lux-text:       #1E293B;
   display: block !important;
 
   li {
-    margin-bottom: 16px !important;
+    margin-bottom: 12px !important;
     display: block !important;
     
     a {
-      color: rgba($lux-navy, 0.7) !important;
+      color: rgba($lux-navy, 0.75) !important;
       font-size: 14px !important;
       text-decoration: none !important;
       transition: all 0.2s ease !important;
       display: inline-block !important;
 
       &:hover {
-        color: $lux-navy !important;
+        color: $lux-gold !important;
         transform: translateX(4px) !important;
       }
     }
   }
 }
 
-// ── NEWSLETTER COLUMN ────────────────────────────────────
-.ft-col--newsletter {
+// ── CORPORATE OFFICE COLUMN ──────────────────────────────
+.ft-col--office {
   @media (max-width: 992px) {
     grid-column: 1 / -1;
-    max-width: 500px;
+    max-width: 520px;
     margin: 0 auto;
     text-align: center;
   }
 }
 
-.ft-sub {
-  font-size: 14px;
-  color: rgba($lux-navy, 0.6);
-  line-height: 1.6;
-  margin-bottom: 24px;
-}
-
-.ft-form {
+.ft-office {
   display: flex;
-  align-items: center;
-  border-bottom: 1px solid rgba($lux-navy, 0.2);
-  padding-bottom: 8px;
-  margin-bottom: 32px;
-  transition: border-color 0.3s ease;
+  flex-direction: column;
+  gap: 12px;
 
-  &:focus-within {
-    border-color: $lux-navy;
-  }
-}
-
-.ft-input {
-  flex: 1;
-  background: transparent !important;
-  border: none !important;
-  outline: none !important;
-  box-shadow: none !important;
-  font-size: 14px;
-  color: $lux-navy !important;
-  padding: 8px 0;
-  font-family: "Inter", sans-serif;
-
-  &::placeholder {
-    color: rgba($lux-navy, 0.3);
-  }
-}
-
-.ft-btn {
-  background: transparent;
-  border: none;
-  color: $lux-navy;
-  font-size: 13px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  cursor: pointer;
-  transition: color 0.3s ease;
-  padding: 8px 0 8px 16px;
-
-  &:hover {
-    color: $lux-gold;
-  }
-}
-
-.ft-error {
-  color: #e63946;
-  font-size: 12px;
-  margin-top: -24px;
-  margin-bottom: 24px;
-}
-
-// ── SOCIAL ICONS ─────────────────────────────────────────
-.ft-social {
-  display: flex;
-  gap: 20px;
-  
   @media (max-width: 992px) {
-    justify-content: center;
+    align-items: center;
   }
 
-  a {
+  &__company {
+    font-size: 13.5px;
+    font-weight: 700;
     color: $lux-navy;
-    font-size: 20px;
-    transition: all 0.3s ease;
+    letter-spacing: 0.04em;
+    margin: 0;
+  }
+
+  &__item {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: rgba($lux-navy, 0.75);
+    margin: 0;
+
+    i {
+      color: $lux-gold;
+      font-size: 16px;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 992px) {
+      justify-content: center;
+      text-align: center;
+    }
+  }
+
+  &__email {
+    color: $lux-navy;
+    font-weight: 600;
     text-decoration: none;
+    transition: color 0.2s ease;
 
     &:hover {
       color: $lux-gold;
-      transform: translateY(-3px);
+    }
+  }
+
+  &__legal {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 4px;
+    padding-top: 12px;
+    border-top: 1px solid $lux-border;
+    font-size: 12px;
+    color: rgba($lux-navy, 0.6);
+    letter-spacing: 0.03em;
+
+    @media (max-width: 992px) {
+      width: 100%;
     }
   }
 }
@@ -202,19 +188,38 @@ $lux-text:       #1E293B;
 // ── BOTTOM BAR ───────────────────────────────────────────
 .ft-bottom {
   text-align: center;
-  padding-top: 40px;
-  border-top: 1px solid rgba($lux-navy, 0.05);
+  padding-top: 32px;
+  border-top: 1px solid $lux-border;
+
+  &__meta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
 
   &__contact {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 16px;
+    gap: 24px;
     font-size: 13px;
     color: $lux-navy;
-    margin-bottom: 12px;
-    font-weight: 500;
     flex-wrap: wrap;
+
+    .ft-contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      line-height: 1.5;
+
+      i {
+        color: $lux-gold;
+        font-size: 15px;
+        flex-shrink: 0;
+      }
+    }
 
     .ft-contact-email {
       color: $lux-navy;
@@ -227,30 +232,36 @@ $lux-text:       #1E293B;
       }
     }
 
-    .ft-contact-dot {
-      color: rgba($lux-navy, 0.4);
-    }
-
     .ft-contact-address {
-      font-style: normal;
-      color: rgba($lux-navy, 0.7);
+      color: rgba($lux-navy, 0.75);
       text-align: center;
-      max-width: 600px;
     }
 
     @media (max-width: 768px) {
       flex-direction: column;
-      gap: 8px;
-      
-      .ft-contact-dot {
-        display: none;
-      }
+      gap: 10px;
+    }
+  }
+
+  &__legal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: rgba($lux-navy, 0.6);
+    letter-spacing: 0.03em;
+
+    .ft-legal-sep {
+      color: rgba($lux-navy, 0.25);
     }
   }
 
   &__copy {
-    color: rgba($lux-navy, 0.4);
+    color: rgba($lux-navy, 0.5);
     font-size: 12px;
+    letter-spacing: 0.04em;
     margin: 0;
   }
 }
