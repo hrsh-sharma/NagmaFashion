@@ -69,6 +69,16 @@ export const content: Routes = [
     loadChildren: () => import("../../components/page/page.module").then((m) => m.PagesModule),
     title: 'Explore Gaonvashi Info Pages – Learn More About Us'
   },
+  {
+    path: 'return-exchange',
+    redirectTo: 'return-policy',
+    pathMatch: 'full'
+  },
+  {
+    path: 'shipping-delevary',
+    redirectTo: 'shipping-policy',
+    pathMatch: 'full'
+  },
   // Seller store pages are disabled — always send these links to the home page
   {
     path: 'seller/store/:slug',
