@@ -7,8 +7,8 @@ import { SeoService } from '../services/seo.service';
     <div class="seo-example-container">
       <!-- Main page title with H1 -->
       <app-seo-heading 
-        title="Gaonvashi Premium Mens and Womens Fashion Online" 
-        description="Discover new season shirts jackets suits denim and more at Gaonvashi. Premium quality fast shipping across India COD and easy returns."
+        title="VashiandCo Premium Mens and Womens Fashion Online" 
+        description="Discover new season shirts jackets suits denim and more at VashiandCo. Premium quality fast shipping across India COD and easy returns."
         level="1"
         headingClass="main-title">
       </app-seo-heading>
@@ -177,9 +177,9 @@ export class SeoExampleComponent implements OnInit {
   ngOnInit() {
     // Set comprehensive SEO data for this page
     this.seoService.setSEOData({
-      title: 'Gaonvashi Premium Mens and Womens Fashion Online',
-      description: 'Discover new season shirts jackets suits denim and more at Gaonvashi. Premium quality fast shipping across India COD and easy returns.',
-      keywords: 'activewear, gym wear, joggers, men\'s clothes, women\'s clothes, stylish outfits, comfort fit, performance clothing, Gaonvashi',
+      title: 'VashiandCo Premium Mens and Womens Fashion Online',
+      description: 'Discover new season shirts jackets suits denim and more at VashiandCo. Premium quality fast shipping across India COD and easy returns.',
+      keywords: 'activewear, gym wear, joggers, men\'s clothes, women\'s clothes, stylish outfits, comfort fit, performance clothing, VashiandCo',
       image: 'https://gaonvashi.in/assets/images/hero-banner.jpg',
       url: 'https://gaonvashi.in',
       type: 'website',

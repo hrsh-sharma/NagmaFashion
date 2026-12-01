@@ -10,4 +10,8 @@ export class NoDataComponent {
   @Input() image: string;
   @Input() text: string;
   @Input() description: string;
+
+  get isCollectionEmpty(): boolean {
+    return (this.class || '').includes('collection-no-data');
+  }
 }

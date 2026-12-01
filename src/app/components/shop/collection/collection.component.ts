@@ -98,27 +98,27 @@ export class CollectionComponent {
     
     switch (categoryLower) {
       case 'activewear':
-        title = 'Activewear Collection | Gym Wear, Sportswear & Fitness Clothes | Gaonvashi';
-        description = 'Shop premium activewear and sportswear at Gaonvashi. Find high-quality gym wear, fitness clothes, yoga pants, sports bras, and athletic wear for men & women. Perfect for workouts, running, and active lifestyle.';
-        keywords = 'activewear, gym wear, sportswear, fitness clothes, workout clothes, yoga pants, sports bras, athletic wear, running clothes, exercise wear, gym clothes, fitness apparel, Gaonvashi';
+        title = 'Activewear Collection | Gym Wear, Sportswear & Fitness Clothes | VashiandCo';
+        description = 'Shop premium activewear and sportswear at VashiandCo. Find high-quality gym wear, fitness clothes, yoga pants, sports bras, and athletic wear for men & women. Perfect for workouts, running, and active lifestyle.';
+        keywords = 'activewear, gym wear, sportswear, fitness clothes, workout clothes, yoga pants, sports bras, athletic wear, running clothes, exercise wear, gym clothes, fitness apparel, VashiandCo';
         break;
 
       case 'men':
-        title = 'Mens Clothing Collection Gaonvashi';
-        description = 'Explore mens shirts jackets suits jeans and more at Gaonvashi. New arrivals fast PAN India delivery COD and easy 7 day returns.';
-        keywords = 'men\'s clothes, men\'s fashion, men\'s clothing, men\'s apparel, men\'s shirts, men\'s pants, men\'s jeans, men\'s jackets, men\'s casual wear, men\'s formal clothes, stylish men\'s fashion, Gaonvashi';
+        title = 'Mens Clothing Collection VashiandCo';
+        description = 'Explore mens shirts jackets suits jeans and more at VashiandCo. New arrivals fast PAN India delivery COD and easy 7 day returns.';
+        keywords = 'men\'s clothes, men\'s fashion, men\'s clothing, men\'s apparel, men\'s shirts, men\'s pants, men\'s jeans, men\'s jackets, men\'s casual wear, men\'s formal clothes, stylish men\'s fashion, VashiandCo';
         break;
 
       case 'women':
-        title = 'Women\'s Clothing Collection | Fashionable Women\'s Apparel & Style | Gaonvashi';
-        description = 'Explore stunning women\'s clothing and fashion at Gaonvashi. Shop trendy women\'s fashion including dresses, tops, jeans, skirts, women\'s casual wear, formal clothes, and stylish women\'s apparel. Fashion that makes you feel confident.';
-        keywords = 'women\'s clothes, women\'s fashion, women\'s clothing, women\'s apparel, women\'s dresses, women\'s tops, women\'s jeans, women\'s skirts, women\'s casual wear, women\'s formal clothes, stylish women\'s fashion, Gaonvashi';
+        title = 'Women\'s Clothing Collection | Fashionable Women\'s Apparel & Style | VashiandCo';
+        description = 'Explore stunning women\'s clothing and fashion at VashiandCo. Shop trendy women\'s fashion including dresses, tops, jeans, skirts, women\'s casual wear, formal clothes, and stylish women\'s apparel. Fashion that makes you feel confident.';
+        keywords = 'women\'s clothes, women\'s fashion, women\'s clothing, women\'s apparel, women\'s dresses, women\'s tops, women\'s jeans, women\'s skirts, women\'s casual wear, women\'s formal clothes, stylish women\'s fashion, VashiandCo';
         break;
 
       default:
-        title = `${category.charAt(0).toUpperCase() + category.slice(1)} Collection | Gaonvashi Fashion Store`;
-        description = `Shop ${category} collection at Gaonvashi. Discover trendy fashion, quality clothing, and stylish apparel for every occasion.`;
-        keywords = `${category}, fashion, clothing, apparel, Gaonvashi, trendy style`;
+        title = `${category.charAt(0).toUpperCase() + category.slice(1)} Collection | VashiandCo Fashion Store`;
+        description = `Shop ${category} collection at VashiandCo. Discover trendy fashion, quality clothing, and stylish apparel for every occasion.`;
+        keywords = `${category}, fashion, clothing, apparel, VashiandCo, trendy style`;
         break;
     }
 
@@ -150,9 +150,9 @@ export class CollectionComponent {
    * Set default SEO meta tags for collections page
    */
   private setDefaultSEO(): void {
-    const title = 'Shop Collections | Activewear, Men\'s & Women\'s Fashion | Gaonvashi';
-    const description = 'Explore our curated collections at Gaonvashi. Shop activewear, men\'s clothing, women\'s fashion, and more. Find the perfect style for every occasion with our quality fashion collections.';
-    const keywords = 'collections, activewear, men\'s clothes, women\'s clothes, fashion collections, stylish clothing, Gaonvashi collections';
+    const title = 'Shop Collections | Activewear, Men\'s & Women\'s Fashion | VashiandCo';
+    const description = 'Explore our curated collections at VashiandCo. Shop activewear, men\'s clothing, women\'s fashion, and more. Find the perfect style for every occasion with our quality fashion collections.';
+    const keywords = 'collections, activewear, men\'s clothes, women\'s clothes, fashion collections, stylish clothing, VashiandCo collections';
 
     // Force title update
     this.forceUpdateTitle(title);

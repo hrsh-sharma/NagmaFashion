@@ -1,31 +1,31 @@
 // Helper function to build collection URL with only the clicked item's slug
 // Format: /collections/itemSlug
 function buildCollectionUrl(item: any): string {
-  return `/collections/${item.slug}`;
+    return `/collections/${item.slug}`;
 }
 
 // Helper function to process menu items recursively and update paths
 function processMenuItems(items: any[], parentSlugs: string[] = []): any[] {
-  return items.map(item => {
-    const currentParentSlugs = item.slug ? [...parentSlugs, item.slug] : parentSlugs;
-    
-    // Process children first
-    const processedChild = item.child && item.child.length > 0 
-      ? processMenuItems(item.child, currentParentSlugs)
-      : item.child;
-    
-    // Update path for link_type === 'link'
-    let updatedPath = item.path;
-    if (item.link_type === 'link' && item.slug) {
-      updatedPath = buildCollectionUrl(item);
-    }
-    
-    return {
-      ...item,
-      child: processedChild,
-      path: updatedPath
-    };
-  });
+    return items.map(item => {
+        const currentParentSlugs = item.slug ? [...parentSlugs, item.slug] : parentSlugs;
+
+        // Process children first
+        const processedChild = item.child && item.child.length > 0
+            ? processMenuItems(item.child, currentParentSlugs)
+            : item.child;
+
+        // Update path for link_type === 'link'
+        let updatedPath = item.path;
+        if (item.link_type === 'link' && item.slug) {
+            updatedPath = buildCollectionUrl(item);
+        }
+
+        return {
+            ...item,
+            child: processedChild,
+            path: updatedPath
+        };
+    });
 }
 
 // Raw menu data
@@ -1366,40 +1366,15 @@ const rawMenuOptions: any[] = [
             }
         ]
     },
-    // {
-    //     "id": 222,
-    //     "title": "Winter Essentials",
-    //     "sort": null,
-    //     "link_type": "link",
-    //     "mega_menu": 1,
-    //     "mega_menu_type": null,
-    //     "slug": "winter-essentials",
-    //     "path": "Winter Essentials",
-    //     "badge_text": null,
-    //     "badge_color": null,
-    //     "content_item": null,
-    //     "item_image_id": null,
-    //     "banner_image_id": null,
-    //     "parent_id": null,
-    //     "is_target_blank": 1,
-    //     "status": 1,
-    //     "created_by_id": 1,
-    //     "created_at": "2025-12-19T11:34:00.000000Z",
-    //     "product_ids": [],
-    //     "blog_ids": [],
-    //     "item_image": null,
-    //     "banner_image": null,
-    //     "child": []
-    // },
     {
-        "id": 223,
-        "title": "summer collection",
+        "id": 222,
+        "title": "Winter Collection",
         "sort": null,
         "link_type": "link",
         "mega_menu": 0,
         "mega_menu_type": "simple",
-        "slug": "summer-collection",
-        "path": "summer collection",
+        "slug": "winter-essentials",
+        "path": "Winter Collection",
         "badge_text": null,
         "badge_color": null,
         "content_item": null,
@@ -1409,14 +1384,14 @@ const rawMenuOptions: any[] = [
         "is_target_blank": 0,
         "status": 1,
         "created_by_id": 1,
-        "created_at": "2026-04-08T07:34:25.000000Z",
+        "created_at": "2025-12-19T11:34:00.000000Z",
         "product_ids": [],
         "blog_ids": [],
         "item_image": null,
         "banner_image": null,
         "child": []
     }
-        ];
+];
 
 // Export processed menu options with updated URLs
 export const menuOptions: any[] = processMenuItems(rawMenuOptions);

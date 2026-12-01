@@ -1,0 +1,100 @@
+$lux-gold: #AD8746;
+$lux-navy: #0D3754;
+$lux-cream: #FAF8F5;
+$lux-border: #E8E4DC;
+$lux-muted: #6E6A63;
+
+.nd-luxury {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  background: $lux-cream !important;
+  border: 1px solid $lux-border !important;
+  border-radius: 14px !important;
+  padding: 64px 28px !important;
+  margin: 16px auto !important;
+  width: 100%;
+
+  &__icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    border: 1px solid rgba($lux-gold, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 24px rgba(13, 55, 84, 0.06);
+
+    i {
+      font-size: 30px;
+      color: $lux-gold;
+    }
+  }
+
+  &__title {
+    font-family: 'Playfair Display', Georgia, serif !important;
+    font-size: 26px !important;
+    font-weight: 600 !important;
+    color: $lux-navy !important;
+    margin: 0 0 10px !important;
+    letter-spacing: 0.01em;
+  }
+
+  &__desc {
+    font-family: 'Inter', sans-serif !important;
+    font-size: 14px !important;
+    line-height: 1.65 !important;
+    color: $lux-muted !important;
+    max-width: 440px !important;
+    margin: 0 0 26px !important;
+  }
+
+  &__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 26px;
+    background: $lux-navy;
+    color: #FFFFFF !important;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+
+    i {
+      font-size: 15px;
+      transition: transform 0.2s ease;
+    }
+
+    &:hover {
+      background: $lux-gold;
+      transform: translateY(-1px);
+
+      i {
+        transform: translateX(3px);
+      }
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .nd-luxury {
+    padding: 44px 18px !important;
+
+    &__title {
+      font-size: 21px !important;
+    }
+
+    &__desc {
+      font-size: 13px !important;
+    }
+  }
+}

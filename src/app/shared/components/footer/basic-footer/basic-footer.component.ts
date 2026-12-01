@@ -88,7 +88,7 @@ export class BasicFooterComponent {
   share() {
     if (navigator.share) {
       navigator.share({
-        title: 'GAONVASHI Luxury Fashion',
+        title: 'VashiandCo Luxury Fashion',
         url: window.location.href
       }).catch(console.error);
     } else {

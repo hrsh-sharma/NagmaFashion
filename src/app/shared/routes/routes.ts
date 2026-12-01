@@ -6,68 +6,68 @@ export const content: Routes = [
   {
     path: "",
     loadChildren: () => import("../../components/themes/themes.module").then((m) => m.ThemesModule),
-    title: 'Gaonvashi Premium Mens and Womens Fashion Online'
+    title: 'VashiandCo Premium Mens and Womens Fashion Online'
   },
   {
     path: 'privacy-policy',
     loadChildren: () =>
       import('../../privacy-policy/privacy-policy.module').then((m) => m.PrivacyPolicyModule),
-    title: 'Privacy Policy – How We Use Your Data | Gaonvashi'
+    title: 'Privacy Policy – How We Use Your Data | VashiandCo'
   },
   {
     path: 'return-policy',
     loadChildren: () =>
       import('../../return-exchange/return-exchange.module').then((m) => m.ReturnExchangeModule),
-    title: 'Easy 7-Day Return Policy – Shop Risk-Free | Gaonvashi'
+    title: 'Easy 7-Day Return Policy – Shop Risk-Free | VashiandCo'
   },
   {
     path: 'refund-and-cancellation',
     loadChildren: () =>
       import('../../refund-and-cancellation/refund-and-cancellation.module').then((m) => m.RefundAndCancellationModule),
-    title: 'Refund & Cancellation Policy – Smooth Shopping | Gaonvashi'
+    title: 'Refund & Cancellation Policy – Smooth Shopping | VashiandCo'
   },
   {
     path: "Contact-Us",
     loadChildren: () => import("../../contact-us/contact-us.module").then((m) => m.ContactUsModule),
-    title: 'Contact Gaonvashi – We’re Here to Help You 24/7'
+    title: 'Contact VashiandCo – We’re Here to Help You 24/7'
   },
   {
     path: 'term-condition',
     loadChildren: () =>
       import('../../term-condition/term-condition.module').then((m) => m.TermConditionModule),
-    title: 'Terms & Conditions – Rules of Using Gaonvashi'
+    title: 'Terms & Conditions – Rules of Using VashiandCo'
   },
   {
     path: "shipping-policy",
     loadChildren: () => import("../../shipping-delevary/shipping-delevary.module").then((m) => m.ShippingDelevaryModule),
-    title: 'Shipping & Delivery Information – Fast & Safe | Gaonvashi'
+    title: 'Shipping & Delivery Information – Fast & Safe | VashiandCo'
   },
   {
     path: "auth",
     loadChildren: () => import("../../components/auth/auth.module").then((m) => m.AuthModule),
     canActivateChild: [AuthGuard],
-    title: 'Login or Register Your Gaonvashi Account Securely'
+    title: 'Login or Register Your VashiandCo Account Securely'
   },
   {
     path: "account",
     loadChildren: () => import("../../components/account/account.module").then((m) => m.AccountModule),
     canActivate: [AuthGuard],
-    title: 'Manage Your Orders & Profile | Gaonvashi Account'
+    title: 'Manage Your Orders & Profile | VashiandCo Account'
   },
   {
     path: "",
     loadChildren: () => import("../../components/shop/shop.module").then((m) => m.ShopModule),
-    title: 'Browse Fashion Clothing Categories – Shop Online | Gaonvashi'
+    title: 'Browse Fashion Clothing Categories – Shop Online | VashiandCo'
   },
   {
     path: "",
     loadChildren: () => import("../../components/blog/blog.module").then((m) => m.BlogModule),
-    title: 'Gaonvashi Blog – Latest Fashion News, Tips & Trends'
+    title: 'VashiandCo Blog – Latest Fashion News, Tips & Trends'
   },
   {
     path: "",
     loadChildren: () => import("../../components/page/page.module").then((m) => m.PagesModule),
-    title: 'Explore Gaonvashi Info Pages – Learn More About Us'
+    title: 'Explore VashiandCo Info Pages – Learn More About Us'
   },
   {
     path: 'return-exchange',
@@ -99,6 +99,6 @@ export const content: Routes = [
     path: '**',
     pathMatch: 'full',
     component: Error404Component,
-    title: '404 Error – Page Not Found | Gaonvashi Fashion Store'
+    title: '404 Error – Page Not Found | VashiandCo Fashion Store'
   }
 ];

@@ -694,7 +694,7 @@ export class CheckoutComponent {
     });
   }
 
-  // PayU Payment Integration (Gaonvashi)
+  // PayU Payment Integration (VashiandCo)
   initiatePayuGaonvashiPaymentIntent(payment_method: string, uuid: any, order_result: any) {
     const userData = localStorage.getItem('account');
     const parsedUserData = JSON.parse(userData || '{}')?.user || {};
@@ -788,7 +788,7 @@ export class CheckoutComponent {
     });
   }
 
-  // Transaction Status Check for Gaonvashi Nabu (and other payment gateways)
+  // Transaction Status Check for VashiandCo Nabu (and other payment gateways)
   checkTransactionStatusSleekSynergy(uuid: any, paymentWindow: Window | null, payment_method: string) {
     this.pollingSubscription = interval(this.pollingInterval).pipe(
       switchMap(() => this.cartService.checkTransectionStatusNeoKred(uuid, payment_method)),

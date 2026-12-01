@@ -1,5 +1,21 @@
-<div [class]="class">
+<div [class]="class" [class.nd-luxury]="isCollectionEmpty">
+  <ng-container *ngIf="isCollectionEmpty; else defaultNoData">
+    <div class="nd-luxury__icon">
+      <i class="ri-shopping-bag-3-line"></i>
+    </div>
+    <h4 class="nd-luxury__title">No Products Found</h4>
+    <p class="nd-luxury__desc">
+      We couldn&rsquo;t find any items matching your current selection. Try adjusting your filters or explore our full collection.
+    </p>
+    <a [routerLink]="['/collections']" class="nd-luxury__cta">
+      <span>Explore All Collections</span>
+      <i class="ri-arrow-right-line"></i>
+    </a>
+  </ng-container>
+
+  <ng-template #defaultNoData>
     <img [src]="image" class="img-fluid" alt="no-data" *ngIf="image">
-    <h4>{{ text | translate}}</h4>
-    <p>{{ description  | translate}}</p>
+    <h4>{{ text | translate }}</h4>
+    <p>{{ description | translate }}</p>
+  </ng-template>
 </div>

@@ -36,9 +36,9 @@ export class ContactUsComponent implements OnInit {
   ngOnInit() {
     // Set unique SEO data for Contact Us page
     this.seoService.setSEOData({
-      title: 'Contact Gaonvashi – We\'re Here to Help You 24/7',
-      description: 'Get in touch with Gaonvashi customer support. We\'re available 24/7 to help with orders, products, and any questions you may have.',
-      keywords: 'contact us, customer support, help, Gaonvashi contact, customer service',
+      title: 'Contact VashiandCo – We\'re Here to Help You 24/7',
+      description: 'Get in touch with VashiandCo customer support. We\'re available 24/7 to help with orders, products, and any questions you may have.',
+      keywords: 'contact us, customer support, help, VashiandCo contact, customer service',
       canonicalUrl: 'http://vashiandco.com/Contact-Us',
       url: 'http://vashiandco.com/Contact-Us',
       type: 'website',

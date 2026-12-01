@@ -139,7 +139,7 @@ export class ProductComponent implements OnInit, OnDestroy {
       url: productUrl,
       canonicalUrl: product.canonical_url || productUrl,
       type: 'product',
-      author: 'Gaonvashi'
+      author: 'VashiandCo'
     });
   }
 
@@ -151,7 +151,7 @@ export class ProductComponent implements OnInit, OnDestroy {
     const category = product.categories?.[0]?.name ? ` ${product.categories[0].name}` : '';
     const price = product.sale_price ? `₹${product.sale_price}` : `₹${product.price}`;
     
-    return `${brand}${product.name}${category} - ${price} | Gaonvashi`;
+    return `${brand}${product.name}${category} - ${price} | VashiandCo`;
   }
 
   /**
@@ -166,7 +166,7 @@ export class ProductComponent implements OnInit, OnDestroy {
     let rawDescription: string = product.meta_description
       || product.short_description
       || product.description
-      || `Shop ${brand}${product.name}${category} online at Gaonvashi. Premium quality, great prices, fast delivery.${discount}`;
+      || `Shop ${brand}${product.name}${category} online at VashiandCo. Premium quality, great prices, fast delivery.${discount}`;
 
     // Sanitize sizing/measurement notes and HTML, normalize whitespace
     rawDescription = this.stripHtmlTags(this.sanitizeProductDescription(rawDescription));
@@ -198,7 +198,7 @@ export class ProductComponent implements OnInit, OnDestroy {
     sanitized = sanitized.replace(/\s{2,}/g, ' ').replace(/\s([\.,;:!\?])/g, '$1').trim();
 
     if (!sanitized) {
-      sanitized = 'Premium quality, great prices, fast delivery from Gaonvashi.';
+      sanitized = 'Premium quality, great prices, fast delivery from VashiandCo.';
     }
 
     return sanitized;
@@ -245,7 +245,7 @@ export class ProductComponent implements OnInit, OnDestroy {
     }
     
     // Add generic keywords
-    keywords.push('buy online', 'Gaonvashi', 'fashion', 'clothing');
+    keywords.push('buy online', 'VashiandCo', 'fashion', 'clothing');
     
     return keywords.join(', ');
   }
