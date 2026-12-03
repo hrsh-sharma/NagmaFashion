@@ -37,8 +37,11 @@ export class ProductComponent {
 
   ngOnChanges() {
     if (Array.isArray(this.productIds) && this.productIds.length) {
+      const targetIds = this.productIds.map(id => Number(id));
       this.product$.subscribe(products => {
-        this.products = products.filter(product => this.productIds?.includes(product.id));
+        this.products = products
+          .filter(product => targetIds.includes(Number(product.id)))
+          .sort((a, b) => targetIds.indexOf(Number(a.id)) - targetIds.indexOf(Number(b.id)));
       });
     }
   }

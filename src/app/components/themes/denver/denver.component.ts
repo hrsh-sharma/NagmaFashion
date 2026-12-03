@@ -41,34 +41,34 @@ export class DenverComponent implements OnInit, AfterViewInit, OnDestroy {
     }
   ];
   public currentBannerIndex = 0;
-  public bannerAnimating    = false;
+  public bannerAnimating = false;
   private bannerTimer: any;
-  public seoExpanded        = false;
+  public seoExpanded = false;
 
   // ── Category section ─────────────────────────────────────
   public activeCatIndex = 0;
   public luxCategories = [
-    { name: 'Lehenga Choli',   sub: 'Bridal & Festive',  badge: 'Up to 60% off', image: 'assets/images/lehanga-choli.png', link: '/collections/lehenga-choli-sets' },
-    { name: 'Sarees',          sub: 'Silk & Designer',    badge: 'Min 30% off',   image: 'assets/images/saree.png',         link: '/collections/sarees'             },
-    { name: 'Salwars & Suits', sub: 'Traditional Styles', badge: 'Up to 50% off', image: 'assets/images/suit-salwar.png',   link: '/collections/salwars-churidars'  },
-    { name: 'Dresses',         sub: 'Western & Fusion',   badge: 'Min 40% off',   image: 'assets/images/dress.png',         link: '/collections/dresses'            },
-    { name: 'Kurtis',          sub: 'Everyday Elegant',   badge: 'Up to 55% off', image: 'assets/images/kurticc.png',       link: '/collections/kurtis'             },
-    { name: 'Tops',            sub: 'Every Occasion',     badge: 'Min 35% off',   image: 'assets/images/top.png',           link: '/collections/tops'               },
+    { name: 'Lehenga Choli', sub: 'Bridal & Festive', badge: 'Up to 60% off', image: 'assets/images/lehanga-choli.png', link: '/collections/lehenga-choli-sets' },
+    { name: 'Sarees', sub: 'Silk & Designer', badge: 'Min 30% off', image: 'assets/images/saree.png', link: '/collections/sarees' },
+    { name: 'Salwars & Suits', sub: 'Traditional Styles', badge: 'Up to 50% off', image: 'assets/images/suit-salwar.png', link: '/collections/salwars-churidars' },
+    { name: 'Dresses', sub: 'Western & Fusion', badge: 'Min 40% off', image: 'assets/images/dress.png', link: '/collections/dresses' },
+    { name: 'Kurtis', sub: 'Everyday Elegant', badge: 'Up to 55% off', image: 'assets/images/kurticc.png', link: '/collections/kurtis' },
+    { name: 'Tops', sub: 'Every Occasion', badge: 'Min 35% off', image: 'assets/images/top.png', link: '/collections/tops' },
   ];
 
-  public categorySlider       = data.categorySlider9;
+  public categorySlider = data.categorySlider9;
   public productSlider6ItemMargin = data.productSlider6ItemMargin;
-  public productSlider4Item   = data.productSlider;
+  public productSlider4Item = data.productSlider;
 
-  public featuredProductIds:  number[] = [10219, 10210, 10249, 10222];
-  public featuredProductIds2: number[] = [10658, 10660, 10365, 10665];
+  public featuredProductIds: number[] = [15197, 15198, 15199, 15200];
+  public featuredProductIds2: number[] = [15201, 15202, 15203, 15204];
 
   // Video carousel
   public currentVideoIndex = 0;
   public videoSlides = [
-    { src: 'assets/images/vdo2.mp4',  title: 'Get Ready With Me - Latest Fashion Trends', loop: true, playing: false },
+    { src: 'assets/images/vdo2.mp4', title: 'Get Ready With Me - Latest Fashion Trends', loop: true, playing: false },
     { src: 'assets/images/vdo-3.mp4', title: 'Get Ready With Me - Latest Fashion Trends', loop: true, playing: false },
-    { src: 'assets/images/GRWM.mp4',  title: 'Get Ready With Me - Latest Fashion Trends', loop: true, playing: false }
+    { src: 'assets/images/GRWM.mp4', title: 'Get Ready With Me - Latest Fashion Trends', loop: true, playing: false }
   ];
 
   constructor(
@@ -76,7 +76,7 @@ export class DenverComponent implements OnInit, AfterViewInit, OnDestroy {
     private route: ActivatedRoute,
     private router: Router,
     private themeOptionService: ThemeOptionService
-  ) {}
+  ) { }
 
   ngAfterViewInit() {
     this.updateVideoCarouselPosition();
@@ -121,37 +121,34 @@ export class DenverComponent implements OnInit, AfterViewInit, OnDestroy {
   }
 
   ngOnInit() {
-    if (this.data?.slug == this.slug) {
-      const allProductIds = [
-        ...(this.data?.content?.products_ids || []),
-        ...this.featuredProductIds,
-        ...this.featuredProductIds2
-      ];
-      const uniqueIds = [...new Set(allProductIds)];
+    const allProductIds = [
+      ...this.featuredProductIds,
+      ...this.featuredProductIds2
+    ];
+    const uniqueIds = [...new Set(allProductIds)];
 
-      const getProducts$ = this.store.dispatch(new GetProductByIds({
-        status: 1,
-        paginate: uniqueIds.length,
-        ids: uniqueIds.join(',')
-      }));
+    const getProducts$ = this.store.dispatch(new GetProductByIds({
+      status: 1,
+      paginate: uniqueIds.length,
+      ids: uniqueIds.join(',')
+    }));
 
-      const brandIds = this.data?.content?.brands?.brand_ids;
-      const getBrand$ = brandIds?.length
-        ? this.store.dispatch(new GetBrands({ status: 1, ids: brandIds.join() }))
-        : null;
+    const brandIds = this.data?.content?.brands?.brand_ids;
+    const getBrand$ = brandIds?.length
+      ? this.store.dispatch(new GetBrands({ status: 1, ids: brandIds.join() }))
+      : null;
 
-      document.body.classList.add('skeleton-body');
+    document.body.classList.add('skeleton-body');
 
-      const actions = [getProducts$];
-      if (getBrand$) actions.push(getBrand$);
+    const actions = [getProducts$];
+    if (getBrand$) actions.push(getBrand$);
 
-      forkJoin(actions).subscribe({
-        complete: () => {
-          document.body.classList.remove('skeleton-body');
-          this.themeOptionService.preloader = false;
-        }
-      });
-    }
+    forkJoin(actions).subscribe({
+      complete: () => {
+        document.body.classList.remove('skeleton-body');
+        this.themeOptionService.preloader = false;
+      }
+    });
 
     this.route.queryParams.subscribe(() => {
       const isDigital = this.route.snapshot.data['data'].theme_option.productBox === 'digital';
@@ -200,16 +197,16 @@ export class DenverComponent implements OnInit, AfterViewInit, OnDestroy {
   }
 
   getVideoTransform(index: number): string {
-    const diff  = index - this.currentVideoIndex;
+    const diff = index - this.currentVideoIndex;
     const scale = index === this.currentVideoIndex ? 1 : 0.75;
     return `translateX(${diff * 20}%) scale(${scale})`;
   }
 
   toggleVideoPlay(index: number) {
     const videos = document.querySelectorAll('.nf-video-slide video');
-    const video  = videos[index] as HTMLVideoElement;
-    if (video.paused) { video.play();  this.videoSlides[index].playing = true;  }
-    else              { video.pause(); this.videoSlides[index].playing = false; }
+    const video = videos[index] as HTMLVideoElement;
+    if (video.paused) { video.play(); this.videoSlides[index].playing = true; }
+    else { video.pause(); this.videoSlides[index].playing = false; }
   }
 
   playVideo(index: number) {
